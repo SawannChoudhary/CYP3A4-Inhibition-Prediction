@@ -1,0 +1,27 @@
+
+CYP3A4 MOLECULAR FEATURE EXTRACTION REPORT
+===========================================
+
+RDKit version: 2026.09.3
+
+Input records: 12328
+Successfully processed: 12328
+Failed records: 0
+
+Morgan fingerprint:
+Radius: 2
+Fingerprint size: 2048
+Chirality included: True
+
+Physicochemical descriptors:
+['molecular_weight', 'logP', 'TPSA', 'HBD', 'HBA', 'rotatable_bonds', 'aromatic_rings']
+
+Final feature matrix shape: (12328, 2059)
+
+Target distribution:
+Y
+0    7218
+1    5110
+
+Full feature matrix:
+data/processed/molecular_features.csv
