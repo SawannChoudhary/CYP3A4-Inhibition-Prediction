@@ -1,0 +1,14 @@
+CYP3A4 DATASET AUDIT SUMMARY
+========================================
+Total records: 12328
+Valid SMILES: 12328
+Invalid SMILES: 0
+Unique valid structures: 12328
+Exact duplicate rows: 0
+Canonical duplicate groups: 0
+Conflicting-label groups: 0
+
+Target label distribution:
+Y
+0    7218
+1    5110
