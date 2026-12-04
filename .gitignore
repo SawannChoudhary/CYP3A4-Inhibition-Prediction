@@ -29,3 +29,5 @@ Thumbs.db
 
 # Temporary files
 *.log
+# VS Code local workspace settings
+.vscode/
