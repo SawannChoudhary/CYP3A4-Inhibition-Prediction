@@ -1,0 +1,22 @@
+{
+    "accuracy": 0.8112493239588967,
+    "balanced_accuracy": 0.8042914590309772,
+    "precision": 0.7768924302788844,
+    "recall": 0.7637075718015666,
+    "specificity": 0.8448753462603878,
+    "f1_score": 0.7702435813034891,
+    "roc_auc": 0.9016017782535217,
+    "average_precision": 0.8750205223019044,
+    "mcc": 0.6101626312201769,
+    "model": "Random_Forest",
+    "cv_best_roc_auc": 0.8951574462816476,
+    "cv_std_roc_auc": 0.010020125319127958,
+    "best_parameters": {
+        "n_estimators": 200,
+        "min_samples_split": 5,
+        "min_samples_leaf": 1,
+        "max_features": 0.2,
+        "max_depth": 40,
+        "class_weight": null
+    }
+}
