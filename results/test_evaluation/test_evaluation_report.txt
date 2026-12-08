@@ -1,0 +1,16 @@
+CYP3A4 INDEPENDENT TEST EVALUATION
+=======================================================
+
+Test compounds: 1850
+Input features: 2055
+
+Model comparison:
+              model  accuracy  balanced_accuracy  precision  recall  specificity  f1_score  roc_auc  average_precision    mcc
+            XGBoost    0.8292             0.8210     0.8068  0.7731       0.8689    0.7896   0.9096             0.8771 0.6464
+      Random_Forest    0.8254             0.8166     0.8041  0.7653       0.8680    0.7842   0.9054             0.8774 0.6383
+Logistic_Regression    0.8189             0.8075     0.8068  0.7405       0.8744    0.7723   0.8945             0.8563 0.6240
+
+Experimental integrity:
+No model was fitted using the test set.
+No hyperparameter tuning was performed using the test set.
+All models were evaluated on identical test compounds.
