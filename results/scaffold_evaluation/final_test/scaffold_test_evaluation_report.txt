@@ -1,0 +1,38 @@
+FINAL SCAFFOLD TEST EVALUATION
+=======================================================
+
+Test compounds: 1941
+Test scaffolds: 964
+Features: 2055
+Prediction threshold: 0.5
+
+Primary model selected before test evaluation:
+XGBoost
+
+Primary model test results:
+model                 XGBoost
+accuracy             0.835652
+balanced_accuracy    0.817639
+precision             0.82963
+recall               0.732984
+specificity          0.902294
+f1                   0.778318
+roc_auc              0.910693
+average_precision    0.872857
+mcc                  0.651674
+tn                       1062
+fp                        115
+fn                        204
+tp                        560
+
+Comparative results:
+              model  accuracy  balanced_accuracy  precision   recall  specificity       f1  roc_auc  average_precision      mcc   tn  fp  fn  tp
+Logistic_Regression  0.819681           0.809981   0.774536 0.764398     0.855565 0.769433 0.897001           0.848716 0.621426 1007 170 180 584
+      Random_Forest  0.815559           0.796249   0.802083 0.705497     0.887001 0.750696 0.898068           0.856307 0.608424 1044 133 225 539
+            XGBoost  0.835652           0.817639   0.829630 0.732984     0.902294 0.778318 0.910693           0.872857 0.651674 1062 115 204 560
+
+The scaffold test set was not used for model training,
+hyperparameter tuning, or model selection.
+
+The primary model was selected using scaffold validation
+ROC-AUC before this final test evaluation.

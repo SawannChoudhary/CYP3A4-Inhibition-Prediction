@@ -1,0 +1,14 @@
+{
+    "best_parameters": {
+        "subsample": 1.0,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "min_child_weight": 1,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "gamma": 0.3,
+        "colsample_bytree": 0.8
+    },
+    "mean_cv_roc_auc": 0.8961079936145347,
+    "std_cv_roc_auc": 0.011084947534647283
+}

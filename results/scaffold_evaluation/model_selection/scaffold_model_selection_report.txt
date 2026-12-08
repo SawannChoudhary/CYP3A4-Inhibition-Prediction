@@ -1,0 +1,20 @@
+SCAFFOLD-AWARE MODEL SELECTION REPORT
+=======================================================
+
+Training compounds: 8555
+Validation compounds: 1832
+CV folds: 5
+Features: 2055
+
+Model ranking based on validation ROC-AUC:
+
+              model  best_cv_roc_auc  cv_roc_auc_std  accuracy  balanced_accuracy  precision   recall  specificity       f1  roc_auc  average_precision      mcc  tn  fp  fn  tp
+            XGBoost         0.896108        0.011085  0.794760           0.785898   0.767442 0.731421     0.840376 0.748999 0.883267           0.836979 0.576052 895 170 206 561
+      Random_Forest         0.888916        0.011796  0.792031           0.786105   0.752618 0.749674     0.822535 0.751143 0.880279           0.834943 0.572526 876 189 192 575
+Logistic_Regression         0.879903        0.013380  0.790393           0.789074   0.734969 0.780965     0.797183 0.757269 0.869579           0.823696 0.573947 849 216 168 599
+
+Highest validation ROC-AUC: XGBoost
+
+IMPORTANT:
+The scaffold test partition was not used in model tuning,
+model fitting, or validation comparison.

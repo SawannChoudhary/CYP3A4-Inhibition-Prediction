@@ -1,0 +1,12 @@
+{
+    "best_parameters": {
+        "n_estimators": 300,
+        "min_samples_split": 5,
+        "min_samples_leaf": 1,
+        "max_features": 0.2,
+        "max_depth": 40,
+        "class_weight": null
+    },
+    "mean_cv_roc_auc": 0.8889156921426979,
+    "std_cv_roc_auc": 0.011796371690527472
+}

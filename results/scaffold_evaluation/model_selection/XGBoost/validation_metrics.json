@@ -1,0 +1,27 @@
+{
+    "accuracy": 0.7947598253275109,
+    "balanced_accuracy": 0.7858983540530449,
+    "precision": 0.7674418604651163,
+    "recall": 0.7314211212516297,
+    "specificity": 0.8403755868544601,
+    "f1": 0.7489986648865153,
+    "roc_auc": 0.8832669200776148,
+    "average_precision": 0.8369794869623468,
+    "mcc": 0.5760521324457064,
+    "tn": 895,
+    "fp": 170,
+    "fn": 206,
+    "tp": 561,
+    "best_cv_roc_auc": 0.8961079936145347,
+    "cv_roc_auc_std": 0.011084947534647283,
+    "best_parameters": {
+        "subsample": 1.0,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "min_child_weight": 1,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "gamma": 0.3,
+        "colsample_bytree": 0.8
+    }
+}
