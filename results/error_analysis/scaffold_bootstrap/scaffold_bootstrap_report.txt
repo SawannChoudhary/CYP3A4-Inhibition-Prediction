@@ -1,0 +1,39 @@
+SCAFFOLD-AWARE BOOTSTRAP ANALYSIS
+============================================================
+
+Bootstrap replicates: 2000
+Random seed: 42
+
+Method:
+Complete scaffolds sampled with replacement.
+Cliff's delta calculated using scaffold multiplicity weights.
+95% percentile confidence intervals reported.
+
+                     comparison       descriptor  n_group_1  n_group_2  n_scaffolds  observed_cliffs_delta  bootstrap_mean_delta  ci_95_lower  ci_95_upper  valid_bootstrap_replicates  ci_excludes_zero
+Actual non-inhibitors: FP vs TN molecular_weight        115       1062          500               0.653869              0.624623     0.442210     0.756000                        2000              True
+Actual non-inhibitors: FP vs TN             logP        115       1062          500               0.702276              0.677083     0.534599     0.776482                        2000              True
+Actual non-inhibitors: FP vs TN             TPSA        115       1062          500              -0.011709             -0.002115    -0.108317     0.113579                        2000             False
+Actual non-inhibitors: FP vs TN              HBD        115       1062          500              -0.261115             -0.215185    -0.401160     0.001663                        2000             False
+Actual non-inhibitors: FP vs TN              HBA        115       1062          500               0.337968              0.303143     0.107725     0.447654                        2000              True
+Actual non-inhibitors: FP vs TN  rotatable_bonds        115       1062          500               0.352673              0.368284     0.262602     0.480070                        2000              True
+Actual non-inhibitors: FP vs TN   aromatic_rings        115       1062          500               0.647146              0.608363     0.444162     0.705286                        2000              True
+    Actual inhibitors: FN vs TP molecular_weight        204        560          518              -0.439540             -0.429489    -0.577003    -0.278987                        2000              True
+    Actual inhibitors: FN vs TP             logP        204        560          518              -0.339592             -0.330021    -0.450387    -0.188076                        2000              True
+    Actual inhibitors: FN vs TP             TPSA        204        560          518              -0.112229             -0.110775    -0.209962    -0.004105                        2000              True
+    Actual inhibitors: FN vs TP              HBD        204        560          518               0.001409             -0.007628    -0.137266     0.102800                        2000             False
+    Actual inhibitors: FN vs TP              HBA        204        560          518              -0.252276             -0.242614    -0.356375    -0.112313                        2000              True
+    Actual inhibitors: FN vs TP  rotatable_bonds        204        560          518              -0.349545             -0.349301    -0.433986    -0.261687                        2000              True
+    Actual inhibitors: FN vs TP   aromatic_rings        204        560          518              -0.422540             -0.411641    -0.526660    -0.284564                        2000              True
+
+Interpretation:
+A confidence interval entirely above zero indicates
+group 1 tends to have higher descriptor values.
+
+A confidence interval entirely below zero indicates
+group 1 tends to have lower descriptor values.
+
+An interval containing zero does not clearly establish
+a directional difference under this bootstrap procedure.
+
+These intervals quantify uncertainty under the chosen
+scaffold-resampling scheme. They do not establish causality.

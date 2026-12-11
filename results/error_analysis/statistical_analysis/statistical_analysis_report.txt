@@ -1,0 +1,40 @@
+STATISTICAL ERROR ANALYSIS
+============================================================
+
+Methodology:
+- Mann-Whitney U test, two-sided
+- Cliff's delta effect size
+- Benjamini-Hochberg FDR correction
+
+A descriptor is marked statistically significant
+when its adjusted p-value is below 0.05.
+
+Results:
+
+Actual inhibitors: FN vs TP
+---------------------------
+aromatic_rings: Cliff's delta=-0.423, adjusted p=3.2404e-20, FDR-significant
+molecular_weight: Cliff's delta=-0.440, adjusted p=3.8189e-20, FDR-significant
+rotatable_bonds: Cliff's delta=-0.350, adjusted p=1.9184e-13, FDR-significant
+logP: Cliff's delta=-0.340, adjusted p=1.3186e-12, FDR-significant
+HBA: Cliff's delta=-0.252, adjusted p=7.6777e-08, FDR-significant
+TPSA: Cliff's delta=-0.112, adjusted p=0.020459, FDR-significant
+HBD: Cliff's delta=0.001, adjusted p=0.97464, Not FDR-significant
+
+Actual non-inhibitors: FP vs TN
+-------------------------------
+aromatic_rings: Cliff's delta=0.647, adjusted p=1.7546e-35, FDR-significant
+logP: Cliff's delta=0.702, adjusted p=2.2008e-34, FDR-significant
+molecular_weight: Cliff's delta=0.654, adjusted p=4.2734e-30, FDR-significant
+rotatable_bonds: Cliff's delta=0.353, adjusted p=5.1372e-10, FDR-significant
+HBA: Cliff's delta=0.338, adjusted p=2.0347e-09, FDR-significant
+HBD: Cliff's delta=-0.261, adjusted p=2.3745e-06, FDR-significant
+TPSA: Cliff's delta=-0.012, adjusted p=0.90086, Not FDR-significant
+
+INTERPRETATION CAUTION
+------------------------------
+Statistical association does not establish causation.
+Descriptor correlations and the small number of descriptor
+features limit mechanistic interpretation.
+These comparisons are exploratory and specific to this
+benchmark test set.

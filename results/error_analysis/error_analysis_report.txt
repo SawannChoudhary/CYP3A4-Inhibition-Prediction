@@ -1,0 +1,26 @@
+XGBOOST ERROR ANALYSIS REPORT
+=======================================================
+
+Total test compounds: 1941
+True negatives: 1062
+False positives: 115
+False negatives: 204
+True positives: 560
+
+Total incorrect predictions: 319
+Overall error rate: 0.1643
+
+Distinct scaffolds: 964
+Scaffolds with at least 3 compounds: 70
+
+Important interpretation:
+Descriptor distributions are descriptive comparisons.
+They do not establish that a descriptor causes prediction errors.
+
+False positives should be compared with true negatives
+among actual non-inhibitors.
+
+False negatives should be compared with true positives
+among actual inhibitors.
+
+No model fitting or threshold optimization was performed.
