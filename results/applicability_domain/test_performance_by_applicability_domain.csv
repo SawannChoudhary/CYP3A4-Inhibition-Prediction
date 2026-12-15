@@ -1,0 +1,3 @@
+applicability_status,n_compounds,accuracy,error_rate,mean_tanimoto_similarity,mean_predicted_probability
+below_reference_coverage,136,0.8235294117647058,0.17647058823529416,0.2753733802899893,0.19910590303014708
+within_reference_coverage,1805,0.8365650969529086,0.1634349030470914,0.5037500715994957,0.3791482451996953

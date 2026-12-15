@@ -1,0 +1,24 @@
+{
+    "method": "Maximum Morgan fingerprint Tanimoto similarity",
+    "fingerprint": {
+        "type": "Morgan bit vector",
+        "radius": 2,
+        "number_of_bits": 2048,
+        "chirality": true,
+        "bond_types": true
+    },
+    "reference_partition": "train",
+    "reference_compounds": 8555,
+    "training_similarity_method": "Leave-one-out nearest-neighbour similarity",
+    "threshold_method": "Training leave-one-out similarity quantile",
+    "threshold_quantile": 0.05,
+    "operational_similarity_threshold": 0.30612244897959184,
+    "validation_compounds": 1832,
+    "test_compounds": 1941,
+    "limitations": [
+        "The threshold is an operational reference-coverage criterion, not a calibrated probability of prediction accuracy.",
+        "Morgan fingerprint Tanimoto similarity measures structural overlap, not biochemical similarity.",
+        "Applicability-domain status does not establish experimental inhibition.",
+        "Test results are descriptive and were not used to select the threshold."
+    ]
+}
