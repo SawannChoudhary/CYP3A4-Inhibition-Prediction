@@ -1,0 +1,68 @@
+SHAP INTERPRETATION REPORT
+=================================================================
+
+MODEL
+Scaffold-trained XGBoost classifier
+
+SOFTWARE
+SHAP version: 0.51.0
+
+EXPLANATION CONFIGURATION
+Background compounds: 100
+Global explanation compounds: 200
+Individual error cases: 6
+Total features: 2055
+Feature perturbation: interventional
+Model output: raw margin (log-odds)
+
+PREDICTION VERIFICATION
+Maximum probability difference: 0.000000029774
+Binary predictions match: True
+
+SHAP ADDITIVITY VERIFICATION
+Expected value: -0.59425134
+Maximum additivity error: 0.0000038156
+Mean additivity error: 0.0000007869
+
+TOP 20 GLOBALLY IMPORTANT FEATURES
+ rank                       feature  mean_absolute_shap  mean_signed_shap         feature_type
+    1             descriptors__logP            0.789007         -0.174344 Molecular descriptor
+    2 descriptors__molecular_weight            0.397294         -0.058500 Molecular descriptor
+    3     fingerprints__morgan_1603            0.297258         -0.060882   Morgan fingerprint
+    4   descriptors__aromatic_rings            0.217999         -0.036755 Molecular descriptor
+    5  descriptors__rotatable_bonds            0.215118          0.028378 Molecular descriptor
+    6     fingerprints__morgan_1536            0.123410         -0.004464   Morgan fingerprint
+    7             descriptors__TPSA            0.113010         -0.002345 Molecular descriptor
+    8     fingerprints__morgan_1152            0.096737         -0.002786   Morgan fingerprint
+    9     fingerprints__morgan_1750            0.088268          0.027254   Morgan fingerprint
+   10     fingerprints__morgan_1114            0.081483         -0.021265   Morgan fingerprint
+   11     fingerprints__morgan_1863            0.073712         -0.024481   Morgan fingerprint
+   12     fingerprints__morgan_0389            0.071054         -0.001289   Morgan fingerprint
+   13     fingerprints__morgan_0714            0.067846         -0.030217   Morgan fingerprint
+   14     fingerprints__morgan_0802            0.063703          0.012782   Morgan fingerprint
+   15     fingerprints__morgan_0456            0.058248          0.000302   Morgan fingerprint
+   16     fingerprints__morgan_0369            0.047645          0.014066   Morgan fingerprint
+   17     fingerprints__morgan_1257            0.045264          0.029287   Morgan fingerprint
+   18     fingerprints__morgan_0807            0.044599         -0.006575   Morgan fingerprint
+   19     fingerprints__morgan_1722            0.043414          0.004144   Morgan fingerprint
+   20     fingerprints__morgan_1171            0.042483          0.003086   Morgan fingerprint
+
+MOLECULAR DESCRIPTOR IMPORTANCE
+ rank                       feature  mean_absolute_shap  mean_signed_shap         feature_type
+    1             descriptors__logP            0.789007         -0.174344 Molecular descriptor
+    2 descriptors__molecular_weight            0.397294         -0.058500 Molecular descriptor
+    4   descriptors__aromatic_rings            0.217999         -0.036755 Molecular descriptor
+    5  descriptors__rotatable_bonds            0.215118          0.028378 Molecular descriptor
+    7             descriptors__TPSA            0.113010         -0.002345 Molecular descriptor
+   23              descriptors__HBA            0.035992         -0.006259 Molecular descriptor
+   70              descriptors__HBD            0.012775          0.000435 Molecular descriptor
+
+INTERPRETATION LIMITATIONS
+- SHAP explains the behaviour of the fitted model.
+- SHAP does not establish biological causality.
+- Morgan fingerprint bits are hashed structural features.
+- Individual fingerprint bits require further structural
+  interpretation before assigning chemical meaning.
+- Global SHAP analysis uses a sample of scaffold-test compounds.
+- This analysis does not constitute external validation.
+- No model fitting or hyperparameter tuning was performed.

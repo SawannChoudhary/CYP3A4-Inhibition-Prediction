@@ -1,0 +1,7 @@
+source_index,scaffold_id,Y,predicted_probability,predicted_label,error_type
+10168,O=C(CSc1nc2ccccc2c(=O)n1-c1ccccc1)Nc1cc2c(s1)CCC2,0,0.9530185,1,FP
+10440,O=C(CN(c1ccccc1)S(=O)(=O)c1ccccc1)NCCSc1nc2ccccc2s1,0,0.9373691,1,FP
+10105,O=C(NC1CCCC1)C(c1ccccc1)N(Cc1ccccc1)C(=O)c1ccn[nH]1,0,0.9323841,1,FP
+6466,c1ccccc1,1,0.006119706,0,FN
+5575,c1ccc(-c2c[nH+]on2)cc1,1,0.011421758,0,FN
+6696,c1ccccc1,1,0.01240558,0,FN

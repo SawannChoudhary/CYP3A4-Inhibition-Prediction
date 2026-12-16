@@ -1,0 +1,8 @@
+rank,feature,mean_absolute_shap,mean_signed_shap,feature_type
+1,descriptors__logP,0.789006639338497,-0.17434446720654054,Molecular descriptor
+2,descriptors__molecular_weight,0.3972937374687404,-0.05850022776377155,Molecular descriptor
+4,descriptors__aromatic_rings,0.21799867657644495,-0.03675501317123125,Molecular descriptor
+5,descriptors__rotatable_bonds,0.21511839403547403,0.02837769602761324,Molecular descriptor
+7,descriptors__TPSA,0.11301025292878183,-0.002344514167845774,Molecular descriptor
+23,descriptors__HBA,0.03599209199014661,-0.006259236918068928,Molecular descriptor
+70,descriptors__HBD,0.012775245646886466,0.00043512940913933594,Molecular descriptor
