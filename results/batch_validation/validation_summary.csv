@@ -1,0 +1,22 @@
+check,result
+"Exactly 1,941 test rows",PASS
+Exact held-out source_index set,PASS
+All rows have successful model status,PASS
+No invalid or failed predictions,PASS
+Input labels match raw dataset,PASS
+Input labels match saved test labels,PASS
+Predicted classes match saved XGBoost results,PASS
+Probabilities match saved results (max abs diff <= 1e-06),PASS
+Class probabilities sum to 1,PASS
+Tanimoto values match independent RDKit recomputation (tol 1e-12),PASS
+Nearest training source indices match,PASS
+Nearest training assay labels match,PASS
+Applicability-domain status matches recomputed threshold,PASS
+Metric: accuracy,0.835652
+Metric: balanced_accuracy,0.817639
+Metric: precision,0.829630
+Metric: recall,0.732984
+Metric: f1,0.778318
+Metric: roc_auc,0.910693
+Metric: average_precision,0.872857
+Metric: mcc,0.651674
