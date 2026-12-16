@@ -333,3 +333,5 @@ The full batch validation reported:
 ## Author and project
 
 Developed as a computational drug-discovery and cheminformatics project. The repository contains the analysis code, validation outputs, figures, and interactive inference application. Dataset and trained model artifacts must be obtained or generated separately as described above.
+Sawan Choudhary
+MSc Bioinformatics and Biotechnology
