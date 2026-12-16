@@ -1,0 +1,16 @@
+name: cyp3a4-repro
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11.18
+  - numpy=2.3.5
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - matplotlib=3.11.2
+  - rdkit=2026.09.3
+  - scikit-learn=1.9.1
+  - py-xgboost=3.4.2
+  - shap=0.51.0
+  - streamlit=1.68.0
+  - joblib=1.6.0
