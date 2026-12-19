@@ -1,0 +1,20 @@
+PubChem AID 1919971 Standard InChI overlap audit
+================================================
+External structure-resolved records: 209
+Veith benchmark records inspected: 12328
+Standard InChI exact matches (tautomer-normalized, stereo-aware): 10
+Standard InChIKey exact matches: 10
+InChIKey connectivity-block matches (stereo-insensitive): 27
+Connectivity-only matches: 17
+Records with parent changed by standardization: 5
+Multi-fragment input records: 5
+InChI errors: 0
+Records requiring review: 29
+Records with no detected identity/connectivity overlap and no other flags: 180
+
+Notes:
+- Standard InChI applies mobile-H tautomer normalization; it avoids RDKit tautomer-space enumeration.
+- Connectivity-block matches ignore stereochemistry and are flagged for manual review.
+- Parent changes and multi-fragment inputs are flagged for chemical review.
+- No records are automatically removed from the source datasets.
+- No model predictions are run; outputs are provisional curation evidence only.

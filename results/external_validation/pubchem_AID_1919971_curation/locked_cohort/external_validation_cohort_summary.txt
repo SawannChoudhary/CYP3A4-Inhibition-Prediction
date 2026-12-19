@@ -1,0 +1,28 @@
+PubChem AID 1919971 external validation cohort curation
+=======================================================
+Provisional no-flag candidates: 180
+Primary binary inhibition cohort: 177
+  Y=1 inhibitor: 45
+  Y=0 non-inhibitor: 132
+  Positive prevalence: 0.254237 (25.42%)
+Activator records held separately: 3
+Inhibitor-phenotype records assigned threshold-negative Y=0: 19
+
+PubChem activity outcomes among primary cohort:
+  Active: 24
+  Inactive: 113
+  Inconclusive: 40
+
+Curation policy:
+- The cohort is provisional with respect to chemical independence: no identity/connectivity flags were detected by the combined RDKit and Standard InChI screens, but exhaustive chemical equivalence cannot be guaranteed.
+- Primary labels retain the curated NCATS paper binary activity-profile label.
+- Activator phenotypes are excluded from the primary binary inhibition cohort and saved separately.
+- Inhibitor-phenotype records that do not meet the paper's activity threshold remain Y=0 and are flagged in label_rationale.
+- Source SMILES and PubChem identifiers were rejoined from the original AID CSV by unique PubChem SID; CIDs were cross-checked.
+- Original assay annotations and overlap-audit fields are preserved.
+- No model predictions were run; no model was retrained or modified.
+
+Files:
+- results\external_validation\pubchem_AID_1919971_curation\locked_cohort\external_validation_primary_cohort.csv
+- results\external_validation\pubchem_AID_1919971_curation\locked_cohort\external_validation_activator_sensitivity.csv
+- results\external_validation\pubchem_AID_1919971_curation\locked_cohort\external_validation_cohort_manifest.csv

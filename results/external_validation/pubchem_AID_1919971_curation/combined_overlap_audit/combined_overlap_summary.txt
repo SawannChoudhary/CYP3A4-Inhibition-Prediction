@@ -1,0 +1,24 @@
+Combined RDKit + Standard InChI external-overlap audit
+======================================================
+External structure-resolved records: 209
+RDKit identity-match flags: 15
+Standard InChI identity-match flags: 10
+Union of identity-match flags: 15
+RDKit connectivity-only flags: 12
+InChI connectivity-only flags: 17
+Union of connectivity-only flags after identity priority: 12
+Parent-standardization flags (union): 5
+Multiple-fragment flags (union): 5
+Standardization/InChI error flags (union): 0
+Total records flagged by either audit: 29
+Provisional no-flag candidates: 180
+Provisional no-flag candidates Y=1: 45
+Provisional no-flag candidates Y=0: 135
+
+Interpretation:
+- Counts are per unique PubChem SID; flag categories overlap.
+- Any record flagged by either method remains in manual review.
+- Connectivity-only matches are possible stereochemical matches, not confirmed identical compounds.
+- Parent changes and multiple fragments require chemical review.
+- No records are deleted from source files and no predictions are run.
+- Provisional no-flag means no overlap was detected by these screens; it is not proof of complete chemical independence.

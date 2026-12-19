@@ -1,0 +1,37 @@
+PubChem AID 1919971 structure and label audit
+====================================================
+Input file: data\external\pubchem_AID_1919971.csv
+Data records after metadata rows: 964
+Unique non-empty SIDs: 964
+Unique non-empty CIDs: 209
+Rows with non-empty SMILES: 209
+Rows with valid RDKit SMILES: 209
+Rows with missing SMILES: 755
+Rows with invalid SMILES: 0
+Rows labelled Phenotype=Inhibitor: 525
+Rows labelled Phenotype=Inactive: 427
+Rows with other/missing phenotypes: 12
+Rows with eligible phenotype and valid SMILES: 205
+  Inhibitor label (1): 71
+  Inactive label (0): 134
+Candidate rows with Active/Inactive outcome consistent with phenotype: 161
+Unique canonical structures among candidate rows: 205
+Repeated canonical structures among candidates: 0
+Canonical structures with conflicting labels: 0
+
+Phenotype counts:
+Phenotype
+Inhibitor    525
+Inactive     427
+Activator     12
+
+PUBCHEM_ACTIVITY_OUTCOME counts:
+PUBCHEM_ACTIVITY_OUTCOME
+Inactive        439
+Active          330
+Inconclusive    195
+
+IMPORTANT: Candidate rows are for manual/source review only. They are not yet
+an external validation set. Remove mixtures, resolve duplicate structures,
+check label semantics and assay compatibility, then compare against the
+Veith benchmark before evaluating the locked model.

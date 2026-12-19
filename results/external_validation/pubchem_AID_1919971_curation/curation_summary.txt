@@ -1,0 +1,25 @@
+PubChem AID 1919971 external-candidate curation audit
+======================================================
+Raw PubChem assay records: 964
+Records with valid RDKit structures: 209
+Records without valid structures: 755
+Records with curve class and efficacy values: 75
+Records without curve class and/or efficacy values: 134
+
+Published binary rule: active if curve rank < 0 and efficacy > 50%; all others inactive.
+Paper-rule active (Y=1): 51
+Paper-rule inactive (Y=0): 158
+Distinct Phenotype=Activator records retained as non-inhibitors: 4 (flagged separately)
+
+Repeated canonical structures (additional rows beyond first): 0
+Canonical structures with conflicting labels: 0
+
+Exact canonical-structure overlap with Veith: 8
+Non-overlapping external candidates: 201
+Overlapping records by label: Y=1 2, Y=0 6
+Non-overlapping candidates by label: Y=1 49, Y=0 152
+
+IMPORTANT: These are candidate records, not yet a locked validation cohort.
+Exact canonical-SMILES matching does not identify salts, tautomers, or near-duplicates.
+Review overlap and chemical standardisation before running the locked model.
+No model predictions or metrics were calculated by this script.

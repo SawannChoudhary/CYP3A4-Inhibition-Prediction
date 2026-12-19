@@ -1,0 +1,181 @@
+PUBCHEM_SID,PUBCHEM_CID_rdkit,paper_binary_label_rdkit,rdkit_identity_match,rdkit_connectivity_only_match,rdkit_parent_changed,rdkit_fragment_count,rdkit_error,rdkit_parent_veith_indices,rdkit_tautomer_veith_indices,rdkit_parent_connectivity_veith_indices,rdkit_tautomer_connectivity_veith_indices,PUBCHEM_CID_inchi,paper_binary_label_inchi,inchi_identity_match,inchi_connectivity_only_match,inchi_parent_changed,inchi_fragment_count,inchi_error,inchi_exact_veith_indices,inchi_connectivity_veith_indices,paper_binary_label,PUBCHEM_CID,identity_overlap_flag,connectivity_only_flag,parent_standardization_flag,multifragment_flag,standardization_error_flag,flagged_by_either_audit,review_reasons,Phenotype,PUBCHEM_ACTIVITY_OUTCOME,Fit_CurveClass,Efficacy,Potency,Curve_Description,Compound QC
+11113125,6604603,0,False,False,False,1,,,,,,6604603,0,False,False,False,1,,,,0,6604603,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Timtec
+124883168,133323,0,False,False,False,1,,,,,,133323,0,False,False,False,1,,,,0,133323,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,42.7289,17.7828,Partial curve; partial efficacy,QC'd by Timtec
+124890383,5280934,0,False,False,False,1,,,,,,5280934,0,False,False,False,1,,,,0,5280934,False,False,False,False,False,False,,Inhibitor,Inconclusive,-3,40.7732,15.8489,Single point of activity,QC'd by Timtec
+144204547,6654,0,False,False,False,1,,,,,,6654,0,False,False,False,1,,,,0,6654,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+144204620,978,0,False,False,False,1,,,,,,978,0,False,False,False,1,,,,0,978,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+144204665,7362,1,False,False,False,1,,,,,,7362,1,False,False,False,1,,,,1,7362,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,54.9138,14.1254,Partial curve; partial efficacy,QC'd by NIEHS
+144204695,637511,0,False,False,False,1,,,,,,637511,0,False,False,False,1,,,,0,637511,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Labotest
+144205110,5280489,0,False,False,False,1,,,,,,5280489,0,False,False,False,1,,,,0,5280489,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+144205671,17100,0,False,False,False,1,,,,,,17100,0,False,False,False,1,,,,0,17100,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SigmaAldrich
+144207830,9958,0,False,False,False,1,,,,,,9958,0,False,False,False,1,,,,0,9958,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SigmaAldrich
+144210656,7463,0,False,False,False,1,,,,,,7463,0,False,False,False,1,,,,0,7463,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Enamine
+144210724,8892,0,False,False,False,1,,,,,,8892,0,False,False,False,1,,,,0,8892,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Enamine
+144211029,326,0,False,False,False,1,,,,,,326,0,False,False,False,1,,,,0,326,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Enamine
+144211286,2724159,1,False,False,False,1,,,,,,2724159,1,False,False,False,1,,,,1,2724159,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,64.5555,39.8107,Partial curve; partial efficacy,QC'd by SIGMA
+144211360,5282110,0,False,False,False,1,,,,,,5282110,0,False,False,False,1,,,,0,5282110,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+144211479,440967,0,False,False,False,1,,,,,,440967,0,False,False,False,1,,,,0,440967,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by LightBiologicals
+144211525,246728,0,False,False,False,1,,,,,,246728,0,False,False,False,1,,,,0,246728,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+144212102,11230,0,False,False,False,1,,,,,,11230,0,False,False,False,1,,,,0,11230,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+144212618,442482,1,False,False,False,1,,,,,,442482,1,False,False,False,1,,,,1,442482,False,False,False,False,False,False,,Inhibitor,Active,-2.2,83.5567,35.4813,Partial curve; partial efficacy,QC'd by SIGMA
+144212973,8175,0,False,False,False,1,,,,,,8175,0,False,False,False,1,,,,0,8175,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+144213246,6998,0,False,False,False,1,,,,,,6998,0,False,False,False,1,,,,0,6998,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+144213585,11463,1,False,False,False,1,,,,,,11463,1,False,False,False,1,,,,1,11463,False,False,False,False,False,False,,Inhibitor,Active,-2.2,74.6592,39.8107,Partial curve; partial efficacy,QC'd by SIGMA
+144213931,5281516,1,False,False,False,1,,,,,,5281516,1,False,False,False,1,,,,1,5281516,False,False,False,False,False,False,,Inhibitor,Active,-2.1,84.2291,28.1838,Partial curve; high efficacy,QC'd by SIGMA
+144213940,641298,0,False,False,False,1,,,,,,641298,0,False,False,False,1,,,,0,641298,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+170464798,5284607,0,False,False,False,1,,,,,,5284607,0,False,False,False,1,,,,0,5284607,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,42.6201,25.1189,Partial curve; partial efficacy,QC'd by Labotest
+170465464,3314,1,False,False,False,1,,,,,,3314,1,False,False,False,1,,,,1,3314,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,61.6611,25.1189,Partial curve; partial efficacy,QC'd by Microsource
+170465504,6989,0,False,False,False,1,,,,,,6989,0,False,False,False,1,,,,0,6989,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Labotest
+170465588,985,0,False,False,False,1,,,,,,985,0,False,False,False,1,,,,0,985,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Specs
+170465630,5281,0,False,False,False,1,,,,,,5281,0,False,False,False,1,,,,0,5281,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Specs
+170465678,637563,1,False,False,False,1,,,,,,637563,1,False,False,False,1,,,,1,637563,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,72.0035,25.1189,Partial curve; partial efficacy,QC'd by Microsource
+170466208,1549992,1,False,False,False,1,,,,,,1549992,1,False,False,False,1,,,,1,1549992,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,55.716,14.1254,Partial curve; partial efficacy,QC'd by Microsource
+170466682,10212,1,False,False,False,1,,,,,,10212,1,False,False,False,1,,,,1,10212,False,False,False,False,False,False,,Inhibitor,Active,-1.1,99.0208,4.4668,Complete curve; high efficacy,QC'd by Specs
+170466869,5281769,0,False,False,False,1,,,,,,5281769,0,False,False,False,1,,,,0,5281769,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+17388664,5281575,0,False,False,False,1,,,,,,5281575,0,False,False,False,1,,,,0,5281575,False,False,False,False,False,False,,Activator,Inactive,1.2,61.5037,7.0795,Complete curve; partial efficacy,QC'd by NIEHS
+17388672,6440940,0,False,False,False,1,,,,,,6440940,0,False,False,False,1,,,,0,6440940,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+17388904,5281567,1,False,False,False,1,,,,,,5281567,1,False,False,False,1,,,,1,5281567,False,False,False,False,False,False,,Inhibitor,Active,-2.2,74.1474,14.1254,Partial curve; partial efficacy,QC'd by NIEHS
+17388908,7127,0,False,False,False,1,,,,,,7127,0,False,False,False,1,,,,0,7127,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+17388953,3893,0,False,False,False,1,,,,,,3893,0,False,False,False,1,,,,0,3893,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+17389045,98356,0,False,False,False,1,,,,,,98356,0,False,False,False,1,,,,0,98356,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+17389067,5273621,0,False,False,False,1,,,,,,5273621,0,False,False,False,1,,,,0,5273621,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+17389119,7438,0,False,False,False,1,,,,,,7438,0,False,False,False,1,,,,0,7438,False,False,False,False,False,False,,Activator,Inactive,2.4,32.205,15.8489,Partial curve; partial efficacy; poor fit,QC'd by NIEHS
+17389137,31253,0,False,False,False,1,,,,,,31253,0,False,False,False,1,,,,0,31253,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+17389652,11005,0,False,False,False,1,,,,,,11005,0,False,False,False,1,,,,0,11005,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+17389989,16724,0,False,False,False,1,,,,,,16724,0,False,False,False,1,,,,0,16724,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+17390038,54670067,0,False,False,False,1,,,,,,54670067,0,False,False,False,1,,,,0,54670067,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by NIEHS
+174006759,5321084,0,False,False,False,1,,,,,,5321084,0,False,False,False,1,,,,0,5321084,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Selleck
+174006771,5280378,0,False,False,False,1,,,,,,5280378,0,False,False,False,1,,,,0,5280378,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+174006848,11092,0,False,False,False,1,,,,,,11092,0,False,False,False,1,,,,0,11092,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,46.3899,25.1189,Partial curve; partial efficacy,QC'd by Microsource
+174006912,73265301,0,False,False,False,1,,,,,,73265301,0,False,False,False,1,,,,0,73265301,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Selleck
+225144209,2969,0,False,False,False,1,,,,,,2969,0,False,False,False,1,,,,0,2969,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+225144211,1057,0,False,False,False,1,,,,,,1057,0,False,False,False,1,,,,0,1057,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,32.1632,28.1838,Partial curve; partial efficacy; poor fit,QC'd by SIGMA
+225144258,14871,0,False,False,False,1,,,,,,14871,0,False,False,False,1,,,,0,14871,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+225144268,308,0,False,False,False,1,,,,,,308,0,False,False,False,1,,,,0,308,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+225144321,1105,0,False,False,False,1,,,,,,1105,0,False,False,False,1,,,,0,1105,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+26749176,16757873,0,False,False,False,1,,,,,,16757873,0,False,False,False,1,,,,0,16757873,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+26750092,10639,0,False,False,False,1,,,,,,10639,0,False,False,False,1,,,,0,10639,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+26754623,5280933,0,False,False,False,1,,,,,,5280933,0,False,False,False,1,,,,0,5280933,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by BIOMOL
+26754943,5497182,0,False,False,False,1,,,,,,5497182,0,False,False,False,1,,,,0,5497182,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by BIOMOL
+26755292,11788398,0,False,False,False,1,,,,,,11788398,0,False,False,False,1,,,,0,11788398,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,32.9828,28.1838,Partial curve; partial efficacy; poor fit,QC'd by UPCMLD
+26756480,442793,1,False,False,False,1,,,,,,442793,1,False,False,False,1,,,,1,442793,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,55.2167,15.8489,Partial curve; partial efficacy,QC'd by BIOMOL
+26756899,16760065,0,False,False,False,1,,,,,,16760065,0,False,False,False,1,,,,0,16760065,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by BIOMOL
+26756915,5316290,0,False,False,False,1,,,,,,5316290,0,False,False,False,1,,,,0,5316290,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by BIOMOL
+26756953,5281654,1,False,False,False,1,,,,,,5281654,1,False,False,False,1,,,,1,5281654,False,False,False,False,False,False,,Inhibitor,Active,-1.1,97.1508,11.2202,Complete curve; high efficacy,QC'd by BIOMOL
+26757418,8294,0,False,False,False,1,,,,,,8294,0,False,False,False,1,,,,0,8294,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SigmaAldrich
+29215390,338,0,False,False,False,1,,,,,,338,0,False,False,False,1,,,,0,338,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Vitas
+363676501,442614,1,False,False,False,1,,,,,,442614,1,False,False,False,1,,,,1,442614,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,67.9263,12.5893,Partial curve; partial efficacy,QC'd by Selleck
+363676701,119093,0,False,False,False,1,,,,,,119093,0,False,False,False,1,,,,0,119093,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+363676704,442416,0,False,False,False,1,,,,,,442416,0,False,False,False,1,,,,0,442416,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+363676775,23757190,1,False,False,False,1,,,,,,23757190,1,False,False,False,1,,,,1,23757190,False,False,False,False,False,False,,Inhibitor,Active,-1.1,98.5449,4.4668,Complete curve; high efficacy,QC'd by Analyticon
+363676972,24123441,0,False,False,False,1,,,,,,24123441,0,False,False,False,1,,,,0,24123441,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+363676986,21764437,0,False,False,False,1,,,,,,21764437,0,False,False,False,1,,,,0,21764437,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,49.6188,28.1838,Partial curve; partial efficacy,QC'd by Analyticon
+363677586,45782972,0,False,False,False,1,,,,,,45782972,0,False,False,False,1,,,,0,45782972,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+363679671,45359548,0,False,False,False,1,,,,,,45359548,0,False,False,False,1,,,,0,45359548,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+363679777,45783238,0,False,False,False,1,,,,,,45783238,0,False,False,False,1,,,,0,45783238,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+363679778,10314695,0,False,False,False,1,,,,,,10314695,0,False,False,False,1,,,,0,10314695,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+363681393,99514,0,False,False,False,1,,,,,,99514,0,False,False,False,1,,,,0,99514,False,False,False,False,False,False,,Activator,Inactive,2.1,658.847,25.1189,Partial curve; high efficacy,QC'd by MedChem Express
+377020361,644019,1,False,False,False,1,,,,,,644019,1,False,False,False,1,,,,1,644019,False,False,False,False,False,False,,Inhibitor,Active,-1.1,97.8755,8.9125,Complete curve; high efficacy,QC'd by Axon Medchem
+377020376,199472,1,False,False,False,1,,,,,,199472,1,False,False,False,1,,,,1,199472,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,65.4613,28.1838,Partial curve; partial efficacy,QC'd by Adooq
+384567896,1046,0,False,False,False,1,,,,,,1046,0,False,False,False,1,,,,0,1046,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Selleck
+405558420,445580,0,False,False,False,1,,,,,,445580,0,False,False,False,1,,,,0,445580,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+405558448,444539,0,False,False,False,1,,,,,,444539,0,False,False,False,1,,,,0,444539,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+405558471,446284,0,False,False,False,1,,,,,,446284,0,False,False,False,1,,,,0,446284,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by MedChem Express
+405558876,5282367,1,False,False,False,1,,,,,,5282367,1,False,False,False,1,,,,1,5282367,False,False,False,False,False,False,,Inhibitor,Active,-2.2,79.4789,14.1254,Partial curve; partial efficacy,QC'd by Prestwick
+405558915,64685,0,False,False,False,1,,,,,,64685,0,False,False,False,1,,,,0,64685,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+405558921,379,0,False,False,False,1,,,,,,379,0,False,False,False,1,,,,0,379,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+405558983,5282457,1,False,False,False,1,,,,,,5282457,1,False,False,False,1,,,,1,5282457,False,False,False,False,False,False,,Inhibitor,Active,-2.2,89.6977,22.3872,Partial curve; partial efficacy,QC'd by Enzo
+405558987,445638,0,False,False,False,1,,,,,,445638,0,False,False,False,1,,,,0,445638,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Enzo
+405558988,14989,1,False,False,False,1,,,,,,14989,1,False,False,False,1,,,,1,14989,False,False,False,False,False,False,,Inhibitor,Active,-2.2,95.4045,25.1189,Partial curve; partial efficacy,QC'd by Microsource
+405559120,6448,0,False,False,False,1,,,,,,6448,0,False,False,False,1,,,,0,6448,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+434146925,446925,0,False,False,False,1,,,,,,446925,0,False,False,False,1,,,,0,446925,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Glixx
+434147043,5281643,0,False,False,False,1,,,,,,5281643,0,False,False,False,1,,,,0,5281643,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,35.5336,28.1838,Partial curve; partial efficacy; poor fit,QC'd by Analyticon
+434147057,65238,1,False,False,False,1,,,,,,65238,1,False,False,False,1,,,,1,65238,False,False,False,False,False,False,,Inhibitor,Active,-1.1,93.5684,7.0795,Complete curve; high efficacy,QC'd by SIGMA
+434147124,6441498,1,False,False,False,1,,,,,,6441498,1,False,False,False,1,,,,1,6441498,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,51.9038,15.8489,Partial curve; partial efficacy,QC'd by Analyticon
+440681287,440917,0,False,False,False,1,,,,,,440917,0,False,False,False,1,,,,0,440917,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+440681430,6857781,0,False,False,False,1,,,,,,6857781,0,False,False,False,1,,,,0,6857781,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+440681721,34751,0,False,False,False,1,,,,,,34751,0,False,False,False,1,,,,0,34751,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,45.6717,28.1838,Partial curve; partial efficacy,QC'd by Microsource
+472319426,5280443,1,False,False,False,1,,,,,,5280443,1,False,False,False,1,,,,1,5280443,False,False,False,False,False,False,,Inhibitor,Active,-1.1,102.417,7.9433,Complete curve; high efficacy,QC'd by Selleck
+472319427,2519,0,False,False,False,1,,,,,,2519,0,False,False,False,1,,,,0,2519,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Bio Vision
+472319428,1203,0,False,False,False,1,,,,,,1203,0,False,False,False,1,,,,0,1203,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Prestwick
+472319429,3220,1,False,False,False,1,,,,,,3220,1,False,False,False,1,,,,1,3220,False,False,False,False,False,False,,Inhibitor,Active,-1.1,97.39,10,Complete curve; high efficacy,QC'd by Selleck
+472319436,5280445,1,False,False,False,1,,,,,,5280445,1,False,False,False,1,,,,1,5280445,False,False,False,False,False,False,,Inhibitor,Inconclusive,-1.2,63.0676,5.0119,Complete curve; partial efficacy,QC'd by Selleck
+472319437,2353,0,False,False,False,1,,,,,,2353,0,False,False,False,1,,,,0,2353,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,32.3666,17.7828,Partial curve; partial efficacy; poor fit,QC'd by Selleck
+472319438,441975,0,False,False,False,1,,,,,,441975,0,False,False,False,1,,,,0,441975,False,False,False,False,False,False,,Inhibitor,Inconclusive,-3,46.7984,35.4813,Single point of activity,QC'd by Prestwick
+472319443,445354,1,False,False,False,1,,,,,,445354,1,False,False,False,1,,,,1,445354,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,51.9241,15.8489,Partial curve; partial efficacy,QC'd by Microsource
+472319444,445154,1,False,False,False,1,,,,,,445154,1,False,False,False,1,,,,1,445154,False,False,False,False,False,False,,Inhibitor,Active,-2.2,88.7975,11.2202,Partial curve; partial efficacy,QC'd by MedChem Express
+472319445,311,0,False,False,False,1,,,,,,311,0,False,False,False,1,,,,0,311,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Specs
+472319446,5144,0,False,False,False,1,,,,,,5144,0,False,False,False,1,,,,0,5144,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319447,370,0,False,False,False,1,,,,,,370,0,False,False,False,1,,,,0,370,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Enzo
+472319448,323,0,False,False,False,1,,,,,,323,0,False,False,False,1,,,,0,323,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319449,243,0,False,False,False,1,,,,,,243,0,False,False,False,1,,,,0,243,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319451,10748,0,False,False,False,1,,,,,,10748,0,False,False,False,1,,,,0,10748,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+472319452,443158,1,False,False,False,1,,,,,,443158,1,False,False,False,1,,,,1,443158,False,False,False,False,False,False,,Inhibitor,Inconclusive,-3,53.9392,31.6228,Single point of activity,QC'd by Microsource
+472319453,5281426,0,False,False,False,1,,,,,,5281426,0,False,False,False,1,,,,0,5281426,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,34.344,25.1189,Partial curve; partial efficacy; poor fit,QC'd by Microsource
+472319457,892,0,False,False,False,1,,,,,,892,0,False,False,False,1,,,,0,892,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319458,5281915,0,False,False,False,1,,,,,,5281915,0,False,False,False,1,,,,0,5281915,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319460,5281116,1,False,False,False,1,,,,,,5281116,1,False,False,False,1,,,,1,5281116,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,81.5682,28.1838,Partial curve; partial efficacy,QC'd by Enzo
+472319461,9823887,0,False,False,False,1,,,,,,9823887,0,False,False,False,1,,,,0,9823887,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+472319462,5274585,0,False,False,False,1,,,,,,5274585,0,False,False,False,1,,,,0,5274585,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,31.7951,35.4813,Partial curve; partial efficacy; poor fit,QC'd by Analyticon
+472319464,442813,0,False,False,False,1,,,,,,442813,0,False,False,False,1,,,,0,442813,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+472319465,73178,1,False,False,False,1,,,,,,73178,1,False,False,False,1,,,,1,73178,False,False,False,False,False,False,,Inhibitor,Active,-2.2,96.3438,12.5893,Partial curve; partial efficacy,QC'd by Analyticon
+472319466,23786427,1,False,False,False,1,,,,,,23786427,1,False,False,False,1,,,,1,23786427,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,74.5726,15.8489,Partial curve; partial efficacy,QC'd by Analyticon
+472319467,5281794,1,False,False,False,1,,,,,,5281794,1,False,False,False,1,,,,1,5281794,False,False,False,False,False,False,,Inhibitor,Active,-2.2,71.5408,17.7828,Partial curve; partial efficacy,QC'd by Analyticon
+472319468,6442560,1,False,False,False,1,,,,,,6442560,1,False,False,False,1,,,,1,6442560,False,False,False,False,False,False,,Inhibitor,Active,-2.1,74.8617,14.1254,Partial curve; high efficacy,QC'd by Analyticon
+472319469,6442612,1,False,False,False,1,,,,,,6442612,1,False,False,False,1,,,,1,6442612,False,False,False,False,False,False,,Inhibitor,Active,-2.2,75.8319,15.8489,Partial curve; partial efficacy,QC'd by Analyticon
+472319470,6474310,0,False,False,False,1,,,,,,6474310,0,False,False,False,1,,,,0,6474310,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+472319471,5280746,0,False,False,False,1,,,,,,5280746,0,False,False,False,1,,,,0,5280746,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319472,485707,0,False,False,False,1,,,,,,485707,0,False,False,False,1,,,,0,485707,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,41.577,15.8489,Partial curve; partial efficacy,QC'd by Microsource
+472319473,107905,1,False,False,False,1,,,,,,107905,1,False,False,False,1,,,,1,107905,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,55.6324,28.1838,Partial curve; partial efficacy,QC'd by Microsource
+472319475,6474309,0,False,False,False,1,,,,,,6474309,0,False,False,False,1,,,,0,6474309,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+472319476,5281762,0,False,False,False,1,,,,,,5281762,0,False,False,False,1,,,,0,5281762,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+472319477,165368942,0,False,False,False,1,,,,,,165368942,0,False,False,False,1,,,,0,165368942,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319478,10393,0,False,False,False,1,,,,,,10393,0,False,False,False,1,,,,0,10393,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+472319480,6728944,0,False,False,False,1,,,,,,6728944,0,False,False,False,1,,,,0,6728944,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319481,92973822,1,False,False,False,1,,,,,,92973822,1,False,False,False,1,,,,1,92973822,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,69.4146,4.4668,Partial curve; partial efficacy; poor fit,QC'd by Microsource
+472319482,165368943,1,False,False,False,1,,,,,,165368943,1,False,False,False,1,,,,1,165368943,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,59.3489,11.2202,Partial curve; partial efficacy,QC'd by Microsource
+472319483,489927,0,False,False,False,1,,,,,,489927,0,False,False,False,1,,,,0,489927,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319484,68972,0,False,False,False,1,,,,,,68972,0,False,False,False,1,,,,0,68972,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Cayman
+472319485,637517,1,False,False,False,1,,,,,,637517,1,False,False,False,1,,,,1,637517,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,51.512,28.1838,Partial curve; partial efficacy,QC'd by Enzo
+472319486,5312508,0,False,False,False,1,,,,,,5312508,0,False,False,False,1,,,,0,5312508,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Cayman
+472319487,119034,1,False,False,False,1,,,,,,119034,1,False,False,False,1,,,,1,119034,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,50.2717,25.1189,Partial curve; partial efficacy,QC'd by Adooq
+472319488,586,0,False,False,False,1,,,,,,586,0,False,False,False,1,,,,0,586,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+472319489,12444896,1,False,False,False,1,,,,,,12444896,1,False,False,False,1,,,,1,12444896,False,False,False,False,False,False,,Inhibitor,Active,-2.2,67.7271,15.8489,Partial curve; partial efficacy,QC'd by MedChem Express
+472319490,7478,0,False,False,False,1,,,,,,7478,0,False,False,False,1,,,,0,7478,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Prestwick
+472319491,5315600,0,False,False,False,1,,,,,,5315600,0,False,False,False,1,,,,0,5315600,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Analyticon
+472319492,267400,0,False,False,False,1,,,,,,267400,0,False,False,False,1,,,,0,267400,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,49.7728,15.8489,Partial curve; partial efficacy,QC'd by Analyticon
+472319493,2758,0,False,False,False,1,,,,,,2758,0,False,False,False,1,,,,0,2758,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Microsource
+472319494,134823823,1,False,False,False,1,,,,,,134823823,1,False,False,False,1,,,,1,134823823,False,False,False,False,False,False,,Inhibitor,Active,-2.2,86.2225,14.1254,Partial curve; partial efficacy,QC'd by Microsource
+472319495,5281522,0,False,False,False,1,,,,,,5281522,0,False,False,False,1,,,,0,5281522,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,32.1104,17.7828,Partial curve; partial efficacy,QC'd by Microsource
+472319496,24766,0,False,False,False,1,,,,,,24766,0,False,False,False,1,,,,0,24766,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Adooq
+472319497,9882981,0,False,False,False,1,,,,,,9882981,0,False,False,False,1,,,,0,9882981,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Adooq
+472319498,441905,0,False,False,False,1,,,,,,441905,0,False,False,False,1,,,,0,441905,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Adooq
+472319499,5353651,1,False,False,False,1,,,,,,5353651,1,False,False,False,1,,,,1,5353651,False,False,False,False,False,False,,Inhibitor,Active,-2.1,95.9692,14.1254,Partial curve; high efficacy,QC'd by Bio Vision
+472319500,60208888,0,False,False,False,1,,,,,,60208888,0,False,False,False,1,,,,0,60208888,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by MedChem Express
+472319501,79050,0,False,False,False,1,,,,,,79050,0,False,False,False,1,,,,0,79050,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SIGMA
+472319502,10467,0,False,False,False,1,,,,,,10467,0,False,False,False,1,,,,0,10467,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Cayman
+472319503,8215,0,False,False,False,1,,,,,,8215,0,False,False,False,1,,,,0,8215,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Enzo
+472319504,100018,0,False,False,False,1,,,,,,100018,0,False,False,False,1,,,,0,100018,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319505,5458674,0,False,False,False,1,,,,,,5458674,0,False,False,False,1,,,,0,5458674,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319506,3037448,1,False,False,False,1,,,,,,3037448,1,False,False,False,1,,,,1,3037448,False,False,False,False,False,False,,Inhibitor,Active,-2.2,102.303,12.5893,Partial curve; partial efficacy,QC'd by DC Chemicals
+472319507,10091424,1,False,False,False,1,,,,,,10091424,1,False,False,False,1,,,,1,10091424,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,75.8773,12.5893,Partial curve; partial efficacy,QC'd by MedChem Express
+472319508,429559,0,False,False,False,1,,,,,,429559,0,False,False,False,1,,,,0,429559,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319509,11168203,0,False,False,False,1,,,,,,11168203,0,False,False,False,1,,,,0,11168203,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,37.7869,39.8107,Partial curve; partial efficacy; poor fit,QC'd by MedChem Express
+472319510,45358147,0,False,False,False,1,,,,,,45358147,0,False,False,False,1,,,,0,45358147,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319511,90472460,0,False,False,False,1,,,,,,90472460,0,False,False,False,1,,,,0,90472460,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319512,165368944,0,False,False,False,1,,,,,,165368944,0,False,False,False,1,,,,0,165368944,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319513,441923,0,False,False,False,1,,,,,,441923,0,False,False,False,1,,,,0,441923,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319514,441921,0,False,False,False,1,,,,,,441921,0,False,False,False,1,,,,0,441921,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319515,72710721,0,False,False,False,1,,,,,,72710721,0,False,False,False,1,,,,0,72710721,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319516,5282769,0,False,False,False,1,,,,,,5282769,0,False,False,False,1,,,,0,5282769,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,30.7659,31.6228,Partial curve; partial efficacy; poor fit,QC'd by Enzo
+472319517,5281120,0,False,False,False,1,,,,,,5281120,0,False,False,False,1,,,,0,5281120,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.4,33.9836,25.1189,Partial curve; partial efficacy; poor fit,QC'd by Enzo
+472319518,5281127,0,False,False,False,1,,,,,,5281127,0,False,False,False,1,,,,0,5281127,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Enzo
+472319519,11679800,0,False,False,False,1,,,,,,11679800,0,False,False,False,1,,,,0,11679800,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by MedChem Express
+472319520,173183,0,False,False,False,1,,,,,,173183,0,False,False,False,1,,,,0,173183,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by MedChem Express
+472319521,13996693,0,False,False,False,1,,,,,,13996693,0,False,False,False,1,,,,0,13996693,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by Glixx
+472319522,165181,0,False,False,False,1,,,,,,165181,0,False,False,False,1,,,,0,165181,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by DC Chemicals
+472319523,3037151,1,False,False,False,1,,,,,,3037151,1,False,False,False,1,,,,1,3037151,False,False,False,False,False,False,,Inhibitor,Active,-2.2,80.368,14.1254,Partial curve; partial efficacy,QC'd by DC Chemicals
+472319524,6918114,1,False,False,False,1,,,,,,6918114,1,False,False,False,1,,,,1,6918114,False,False,False,False,False,False,,Inhibitor,Inconclusive,-2.2,50.3362,15.8489,Partial curve; partial efficacy,QC'd by Carbosynth
+472319525,123908,0,False,False,False,1,,,,,,123908,0,False,False,False,1,,,,0,123908,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by ChemFaces
+50112799,34756,0,False,False,False,1,,,,,,34756,0,False,False,False,1,,,,0,34756,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SigmaAldrich
+90341014,44458691,0,False,False,False,1,,,,,,44458691,0,False,False,False,1,,,,0,44458691,False,False,False,False,False,False,,Inactive,Inactive,4,,,,QC'd by SigmaAldrich

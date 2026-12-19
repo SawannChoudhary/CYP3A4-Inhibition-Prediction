@@ -1,0 +1,4 @@
+group,n,external_y0,external_y1,predicted_y1,predicted_y1_rate,mean_model_probability_y1,within_reference_coverage,below_reference_coverage
+Source phenotype Inactive,113,113,0,0,0.0,0.0479742628980667,71,42
+Inhibitor phenotype meeting paper activity threshold,45,0,45,3,0.06666666666666667,0.18331004722664754,28,17
+Inhibitor phenotype below paper activity threshold,19,19,0,0,0.0,0.10032094347499017,15,4

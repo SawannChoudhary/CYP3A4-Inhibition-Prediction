@@ -1,0 +1,23 @@
+PubChem AID 1919971 standardized structure-overlap audit
+=========================================================
+External structure-resolved records: 209
+Veith benchmark records inspected: 12328
+Raw exact canonical isomeric SMILES matches: 8
+Standardized parent matches (stereo retained): 10
+Standardized parent connectivity matches (stereo ignored): 27
+Canonical tautomer matches (stereo retained): 15
+Canonical tautomer connectivity matches (stereo ignored): 26
+Any parent/tautomer identity match: 15
+Connectivity-only possible stereochemical matches: 12
+Records requiring manual review: 29
+Records with standardization errors: 0
+Records with multiple fragments in input: 5
+Records whose standardized parent differs from raw canonical structure: 5
+Records with no detected parent/tautomer/connectivity match: 180
+
+Interpretation:
+- Match categories overlap and must not be summed.
+- Parent/tautomer matches are identity-level overlap candidates for exclusion.
+- Connectivity-only matches may be stereoisomers and require manual review.
+- Multi-fragment records and parent changes require chemical review.
+- This audit does not run predictions or lock the external cohort.

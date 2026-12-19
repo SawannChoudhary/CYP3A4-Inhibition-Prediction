@@ -1,0 +1,77 @@
+PubChem AID 1919971 external evaluation of the locked CYP3A4 model
+===================================================================
+
+MODEL AND EVALUATION POLICY
+- Saved scaffold-tuned XGBoost model loaded via src.predict_compound.load_model().
+- No model retraining, hyperparameter tuning, threshold selection, or calibration was performed.
+- Single-compound inference reused src.predict_compound.predict_compound().
+- Binary class labels are the curated NCATS paper activity-profile labels.
+- Predicted class is the saved model's predict() output; probabilities are model-estimated outputs.
+- Applicability-domain similarity uses radius-2, 2048-bit Morgan fingerprints, chirality and bond types enabled.
+- Reference set is the 8,555 compounds in the original scaffold-training partition.
+- Operational applicability-domain threshold: 0.306122.
+- External probabilities have not been assessed for calibration.
+
+COHORT
+- Total compounds: 177
+- Inhibitors (Y=1): 45
+- Non-inhibitors (Y=0): 132
+- Positive prevalence: 0.254237 (25.42%)
+- Original PubChem outcomes: {'Inactive': 113, 'Inconclusive': 40, 'Active': 24}
+- Original phenotypes: {'Inactive': 113, 'Inhibitor': 64}
+
+EXTERNAL PERFORMANCE
+- n: 177
+- positive_prevalence: 0.2542372881355932
+- accuracy: 0.762712 (stratified compound-bootstrap 95% CI 0.745763 to 0.779661)
+- balanced_accuracy: 0.533333 (stratified compound-bootstrap 95% CI 0.500000 to 0.566667)
+- precision: 1.000000 (stratified compound-bootstrap 95% CI 0.000000 to 1.000000)
+- recall_sensitivity: 0.066667 (stratified compound-bootstrap 95% CI 0.000000 to 0.133333)
+- specificity: 1.000000 (stratified compound-bootstrap 95% CI 1.000000 to 1.000000)
+- f1: 0.125000 (stratified compound-bootstrap 95% CI 0.000000 to 0.235294)
+- roc_auc: 0.783923 (stratified compound-bootstrap 95% CI 0.698310 to 0.862803)
+- average_precision: 0.612362 (stratified compound-bootstrap 95% CI 0.498101 to 0.737342)
+- mcc: 0.224888 (stratified compound-bootstrap 95% CI 0.000000 to 0.320818)
+- tn: 132
+- fp: 0
+- fn: 42
+- tp: 3
+
+CONFUSION MATRIX
+- TN=132, FP=0, FN=42, TP=3
+
+APPLICABILITY-DOMAIN COVERAGE
+- Coverage groups: {'Within reference coverage': 114, 'Below reference coverage': 63}
+- Coverage is a structural reference-coverage indicator, not a probability of correctness.
+
+INTERPRETATION LIMITATIONS
+- This is cross-assay evaluation: the external NCATS/PubChem assay differs from the Veith benchmark.
+- The external cohort is small and class-imbalanced; uncertainty intervals should be considered.
+- Stratified bootstrap resamples compounds within class and does not capture all assay/source selection uncertainty.
+- The external cohort is provisionally chemically independent based on the combined RDKit and Standard InChI screens; exhaustive chemical equivalence cannot be guaranteed.
+- 19 retained records have an Inhibitor phenotype but do not meet the paper's binary curve/efficacy threshold; they remain flagged in the input cohort.
+- Three activators were excluded from the primary binary cohort and were not included in these metrics.
+- Model-estimated probabilities are not established as calibrated probabilities.
+- Results do not constitute experimental confirmation or clinical drug-drug interaction risk prediction.
+
+SECONDARY PUBCHEM OUTCOME SENSITIVITY ANALYSIS
+- Definitive PubChem Active/Inactive outcome subset size: 137
+- Curated external labels agree with Active=1 / Inactive=0 in this subset: True
+- This subset analysis is secondary and does not replace the primary NCATS paper-rule evaluation.
+- See external_pubchem_definitive_outcome_sensitivity_metrics.csv when both classes are present.
+
+SOURCE-PHENOTYPE SUBGROUPS
+- See external_source_phenotype_subgroups.csv for the source Inactive, threshold-positive Inhibitor, and threshold-negative Inhibitor groups.
+
+OUTPUT FILES
+- external_validation_predictions.csv
+- external_validation_metrics.csv
+- external_confusion_matrix.csv
+- external_performance_by_applicability_domain.csv
+- external_pubchem_definitive_outcome_sensitivity_predictions.csv
+- external_pubchem_definitive_outcome_sensitivity_metrics.csv
+- external_source_phenotype_subgroups.csv
+- external_roc_curve.png
+- external_precision_recall_curve.png
+- external_confusion_matrix.png
+- external_probability_distribution.png

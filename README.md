@@ -38,6 +38,43 @@ Confusion matrix at the model's 0.5 classification threshold:
 
 XGBoost was selected before final test evaluation using the scaffold validation partition. Its validation ROC-AUC was **0.8833**, compared with **0.8803** for Random Forest. The validation difference was modest; the held-out test set was not used to select the model.
 
+## External Validation
+
+The scaffold-trained XGBoost model was evaluated on a separately sourced
+NCATS CYP3A4 qHTS dataset from PubChem BioAssay AID 1919971.
+
+The curated primary external cohort contained **177 compounds**:
+45 inhibitors and 132 non-inhibitors. Structural overlap screening was
+performed before evaluation. Chemical independence remains provisional.
+
+| Metric | External result |
+|---|---:|
+| Accuracy | 76.27% |
+| Balanced accuracy | 53.33% |
+| ROC-AUC | 0.7839 |
+| Average precision | 0.6124 |
+| Recall | 6.67% |
+| Specificity | 100.00% |
+| F1-score | 0.1250 |
+
+The original classification threshold of 0.5 was retained without
+optimisation on the external cohort. The model identified 3 of the
+45 labelled inhibitors. This indicates limited sensitivity at the
+selected threshold despite some ranking discrimination.
+
+This is a cross-assay evaluation. Differences in assay conditions,
+chemical space, and label definitions limit direct comparability
+with the Veith benchmark.
+
+The model predicts benchmark assay labels, not clinical drug-drug
+interaction risk. No experimental validation or probability
+calibration was performed.
+
+**Detailed methodology, cohort curation, results, and limitations:**
+[External Validation Report](docs/external_validation.md)
+
+**External assay source:** [PubChem BioAssay AID 1919971](https://pubchem.ncbi.nlm.nih.gov/bioassay/1919971)
+
 ## Dataset
 
 - **Dataset:** `CYP3A4_Veith`
