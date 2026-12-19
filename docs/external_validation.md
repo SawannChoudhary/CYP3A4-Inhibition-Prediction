@@ -129,7 +129,7 @@ The external-validation scripts, curated cohort, audit tables, prediction output
 - `evaluate_external_pubchem.py`
 - `evaluate_activator_sensitivity.py`
 
-The locked primary cohort and activator sensitivity cohort are stored under `results/external_validation/curation/locked_cohort/`. Main evaluation outputs and the text report are stored under `results/external_validation/evaluation/`.
+The locked primary cohort and activator sensitivity cohort are stored under `results/external_validation/pubchem_AID_1919971_curation/locked_cohort/`. Main evaluation outputs and the text report are stored under `results/external_validation/pubchem_AID_1919971_evaluation/`.
 
 ## References
 
